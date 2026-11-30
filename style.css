@@ -12,9 +12,19 @@
     font-family: 'hybrid-o';
     src: url('fonts/hybrid_o.ttf');
 }
+@font-face {
+    font-family: 'fantasque';
+    src: url('fonts/FantasqueMonoRegular.ttf');
+    size-adjust: 120%;
+}
+@font-face {
+    font-family: 'audionugget';
+    src: url('fonts/AudioNugget.ttf');
+}
 
 body, html {
-    font-family: 'bigblueterm';
+    font-family: 'fantasque';
+    font-weight: 600;
 /* grid and layout */
 main {
     max-width: 70rem;
@@ -31,7 +41,7 @@ main {
 
 
 h1, h2, h3, h4, h5 {
-    font-family: 'hybrid-o';
+    font-family: 'audionugget';
     font-size: 2em;
     margin-top: 5px;
     margin-bottom: 5px;
